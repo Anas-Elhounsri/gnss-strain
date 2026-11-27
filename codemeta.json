@@ -6,7 +6,6 @@
   "description": "Strain-rate estimation from GNSS velocity fields.",
   "codeRepository": "https://github.com/Anas-Elhounsri/gnss-strain",
   "readme": "https://github.com/Anas-Elhounsri/gnss-strain/blob/main/README.md",
-  "referencePublication": "https://doi.org/10.5281/zenodo.5555555",
   "license": "MIT",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
